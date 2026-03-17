@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dog Drawing</title>
+  <style>
+    body {
+      background: #f0f8ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: sans-serif;
+    }
+    .container {
+      text-align: center;
+    }
+    h1 { color: #555; margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Woof!</h1>
+    <svg width="400" height="420" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg">
+
+      <!-- Tail -->
+      <path d="M310 300 Q370 260 355 210 Q345 190 330 205 Q340 230 300 270" fill="#c8a165" stroke="#8b6340" stroke-width="3"/>
+
+      <!-- Body -->
+      <ellipse cx="210" cy="300" rx="130" ry="90" fill="#d4a96a" stroke="#8b6340" stroke-width="3"/>
+
+      <!-- Front legs -->
+      <rect x="120" y="360" width="35" height="55" rx="15" fill="#d4a96a" stroke="#8b6340" stroke-width="3"/>
+      <rect x="190" y="360" width="35" height="55" rx="15" fill="#d4a96a" stroke="#8b6340" stroke-width="3"/>
+
+      <!-- Back legs -->
+      <rect x="260" y="355" width="35" height="55" rx="15" fill="#c8a165" stroke="#8b6340" stroke-width="3"/>
+      <rect x="305" y="355" width="35" height="55" rx="15" fill="#c8a165" stroke="#8b6340" stroke-width="3"/>
+
+      <!-- Paws front -->
+      <ellipse cx="137" cy="415" rx="20" ry="10" fill="#c8a165" stroke="#8b6340" stroke-width="2"/>
+      <ellipse cx="207" cy="415" rx="20" ry="10" fill="#c8a165" stroke="#8b6340" stroke-width="2"/>
+      <!-- Paws back -->
+      <ellipse cx="277" cy="410" rx="20" ry="10" fill="#b8914f" stroke="#8b6340" stroke-width="2"/>
+      <ellipse cx="322" cy="410" rx="20" ry="10" fill="#b8914f" stroke="#8b6340" stroke-width="2"/>
+
+      <!-- Neck -->
+      <ellipse cx="145" cy="255" rx="45" ry="40" fill="#d4a96a" stroke="#8b6340" stroke-width="3"/>
+
+      <!-- Head -->
+      <ellipse cx="130" cy="180" rx="75" ry="70" fill="#d4a96a" stroke="#8b6340" stroke-width="3"/>
+
+      <!-- Ears -->
+      <ellipse cx="68" cy="145" rx="28" ry="45" fill="#b8914f" stroke="#8b6340" stroke-width="3" transform="rotate(-15 68 145)"/>
+      <ellipse cx="192" cy="145" rx="28" ry="45" fill="#b8914f" stroke="#8b6340" stroke-width="3" transform="rotate(15 192 145)"/>
+
+      <!-- Snout -->
+      <ellipse cx="128" cy="205" rx="38" ry="28" fill="#e8c48a" stroke="#8b6340" stroke-width="2"/>
+
+      <!-- Nose -->
+      <ellipse cx="128" cy="193" rx="16" ry="11" fill="#333"/>
+      <!-- Nose shine -->
+      <ellipse cx="122" cy="189" rx="5" ry="3" fill="#666"/>
+
+      <!-- Mouth -->
+      <path d="M112 210 Q128 225 144 210" fill="none" stroke="#8b6340" stroke-width="2.5" stroke-linecap="round"/>
+
+      <!-- Eyes -->
+      <circle cx="100" cy="168" r="14" fill="white" stroke="#8b6340" stroke-width="2"/>
+      <circle cx="158" cy="168" r="14" fill="white" stroke="#8b6340" stroke-width="2"/>
+      <circle cx="103" cy="168" r="8" fill="#3d2000"/>
+      <circle cx="161" cy="168" r="8" fill="#3d2000"/>
+      <!-- Eye shine -->
+      <circle cx="106" cy="164" r="3" fill="white"/>
+      <circle cx="164" cy="164" r="3" fill="white"/>
+
+      <!-- Eyebrows -->
+      <path d="M88 152 Q100 146 114 152" fill="none" stroke="#8b6340" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M146 152 Q158 146 172 152" fill="none" stroke="#8b6340" stroke-width="2.5" stroke-linecap="round"/>
+
+      <!-- Tongue -->
+      <ellipse cx="128" cy="224" rx="12" ry="10" fill="#e05c7a" stroke="#c04060" stroke-width="1.5"/>
+      <line x1="128" y1="214" x2="128" y2="234" stroke="#c04060" stroke-width="1.5"/>
+
+      <!-- Collar -->
+      <rect x="95" y="230" width="80" height="16" rx="8" fill="#e94560" stroke="#c0283e" stroke-width="2"/>
+      <circle cx="135" cy="246" r="7" fill="#ffd700" stroke="#c8a000" stroke-width="1.5"/>
+
+      <!-- Spots on body -->
+      <ellipse cx="240" cy="280" rx="25" ry="18" fill="#b8914f" opacity="0.5"/>
+      <ellipse cx="180" cy="310" rx="18" ry="13" fill="#b8914f" opacity="0.4"/>
+
+    </svg>
+  </div>
+</body>
+</html>
